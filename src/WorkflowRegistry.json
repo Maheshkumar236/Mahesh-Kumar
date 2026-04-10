@@ -1,0 +1,16 @@
+{
+  "workflows": [
+    {
+      "id": "aadhaar-download",
+      "name": "Aadhaar Download",
+      "steps": [
+        { "type": "open", "payload": "https://uidai.gov.in" },
+        { "type": "click", "target": "Download Aadhaar" },
+        { "type": "ask-input", "payload": "Aadhaar Number" },
+        { "type": "ask-input", "payload": "OTP" },
+        { "type": "print" }
+      ],
+      "createdAt": 1712764153000
+    }
+  ]
+}

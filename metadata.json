@@ -1,0 +1,8 @@
+{
+  "name": "MK-LIGHTBOT ULTRA",
+  "description": "A hyper-intelligent autonomous Windows desktop agent with a futuristic glassmorphism UI, cognitive intent engine, and advanced task orchestration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
